@@ -1,0 +1,507 @@
+/* Site Background by by Elena Putina on Unsplash (see footer for credtis)*/
+
+/* ------------GLOBAL STYLES---------------*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+
+h1, h2, h3, h4 {
+    font-weight: 1000;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(198, 2, 2);
+}
+
+a:hover {
+    color: white;
+}
+
+
+/* ------------NAVIGATION BAR EVERY PAGE---------------*/
+
+.navigation_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: 0 auto;
+    padding-top: 2rem;
+    gap: 2rem;
+}
+
+nav {
+    flex:2
+}
+
+.logo {
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    box-shadow: 10px 12px rgba(198, 2, 2, 0.5);
+}
+
+.logo img {
+    width: 55px;
+    height: auto;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 10px 12px rgba(198, 2, 2, 0.5);
+    padding: 0;
+    margin: 0;
+}
+
+
+nav ul li a {
+    display: block;
+    padding: 1rem;
+    color: rgb(198, 2, 2);
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: rgba(198, 2, 2, 0.5);
+    color: white;
+}
+
+
+/* ------------HOME PAGE---------------*/
+body#home {
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+body#home header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15rem;
+}
+
+body#home h1 {
+    color: rgb(198, 2, 2);
+    font-size: 60px;
+}
+
+body#home header h4 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.header_content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 10rem;
+    margin-bottom: 6rem;
+    gap: 5rem;
+    padding: 2rem;
+}
+
+.header_text {
+    max-width: 800px;
+    text-align: left;
+}
+
+.header_photo img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 5%;
+    box-shadow: 12px 30px rgba(198, 2, 2, 0.5);
+}
+
+.scroll-indicator {
+    font-size: 20px;
+    text-align: center;
+}
+
+.scroll-indicator i {
+    font-size: 40px;
+    color: rgb(198, 2, 2);
+    vertical-align: middle;
+}
+
+
+/* ----------HOME MAIN---------- */
+
+body#home main {
+    text-align: center;
+}
+
+/* About Section */
+
+#about_me {
+    margin-bottom: 15rem;
+}
+
+#about_me h2 {
+    font-size: 60px;
+    color: rgb(198, 2, 2);
+    margin-bottom: 8rem;
+}
+
+.about_content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.about_photo img {
+    max-width: 300px;
+    border-radius: 5%;
+    box-shadow: 12px 30px rgba(198, 2, 2, 0.5);
+}
+
+.about_text {
+    max-width: 800px;
+    text-align: left;
+    font-size: 20px;
+    padding: 2rem;
+}
+
+.about_text {
+    list-style-position: inside;
+}
+
+/* Education Section */
+
+#education {
+    margin-bottom: 15rem;
+}
+
+#education h2 {
+    font-size: 60px;
+    margin-bottom: 8rem;
+    color: rgb(198, 2, 2);
+}
+
+.education_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 300px);
+    gap: 3rem;
+    justify-content: center;
+}
+
+.education_skills {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 5%;
+    box-shadow: 12px 30px rgba(198, 2, 2, 0.5);
+}
+
+.education_skills h4 {
+    text-align: center;
+    color: rgb(198, 2, 2);
+    margin-bottom: 1rem;
+}
+
+.education_skills ul {
+    list-style-position: inside;
+    list-style-type: square;
+    text-align: left;
+}
+
+.education_skills ul li::marker {
+    color: red;
+}
+
+/* Traits Section */
+
+#traits {
+    margin-bottom: 15rem;
+}
+
+#traits h2 {
+    font-size: 60px;
+    color: rgb(198, 2, 2);
+    margin-bottom: 8rem;
+}
+
+#traits ul {
+    display: inline-block;
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 10%;
+    box-shadow: 12px 30px rgba(198, 2, 2, 0.5);
+    list-style: none;
+}
+
+#traits ul li {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+}
+
+
+/* ------------PORTFOLIO PAGE---------------*/
+
+body#portfolio{
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    background-position: center;  
+}
+
+body#portfolio header {
+    min-height: 40vh;
+    text-align: center;
+}
+
+.portfolio_intro h1 {
+    margin-top: 5rem;
+    color: rgb(198, 2, 2);
+}
+
+.portfolio_intro blockquote {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+}
+
+.quote_author {
+    margin-top: 1rem;
+}
+
+body#portfolio main {
+    display: flex;
+    justify-content: center;
+}
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 3rem;
+    margin: 5rem auto 15rem auto;
+    padding: 2rem;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 5%;
+    box-shadow: 12px 30px rgba(198, 2, 2, 0.5);
+    max-width: 450px;
+}
+
+.project h4 {
+    color: rgb(198, 2, 2);
+    margin-bottom: 2rem;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+    border-radius: 5%;
+    margin: 2rem 0;
+}
+
+
+/* ------------CONTACT ME PAGE---------------*/
+
+body#contact {
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    background-position: center;  
+}
+
+body#contact header {
+    text-align: center;
+}
+
+.contact_intro h1 {
+    margin-top: 5rem;
+    color: rgb(198, 2, 2);
+}
+
+.contact_intro blockquote {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+}
+
+.quote_author {
+    margin-top: 1rem;
+}
+
+
+body#contact main {
+    display: flex;
+    justify-content: center;
+}
+
+.contact_section {
+    width: 100%;
+    margin: 5rem 0 15rem 0;
+    padding: 2rem;
+}
+
+.contact_form {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 20px 40px rgba(198, 2, 2, 0.5);
+}
+
+#contact_form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form_label {
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+
+.form_input {
+    padding: 10px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 3px;
+    margin-top: 0.5rem;
+}
+
+input[type="submit"] {
+    margin-top: 2rem;
+    padding: 14px;
+    background-color: #029c33;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: rgba(198, 2, 2, 0.7);
+}
+
+
+/* ------------FOOTER EVERY PAGE---------------*/
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* ------------RESPONSIVE STYLES---------------*/
+
+@media screen and (max-width: 1024px) {
+
+    .navigation_content {
+        width: 90%;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    body#home header,   
+    #about_me,
+    #education,
+    #traits {
+        margin-bottom: 8rem;
+    }
+
+    .header_content {
+        flex-direction: column;
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+        padding: 2rem;
+    }
+
+    .header_text,.about_text {
+        text-align: center;
+    }
+
+
+    #about_me h2,
+    #education h2,
+    #traits h2 {
+        font-size: 40px;
+        margin-bottom: 5rem;
+    }
+
+    .projects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projects,.contact_section {
+        margin: 3rem auto 10rem auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    body#home h1,
+    body#portfolio header h1,
+    .contact_intro h1 {
+        font-size: 28px;
+    }
+
+    body#home header h4 {
+        font-size: 20px;
+    }
+
+    .scroll-indicator,.scroll-indicator i {
+        font-size: 20px;
+    }
+
+    .contact_form {
+        width: 95%;
+        margin-bottom: 10rem;
+    }
+
+    #traits ul li {
+        font-size: 1.2rem;
+    }
+}
+
+
+
+/* ------------JAVASCRIPT POP-UP---------------*/
+
+
+#pop_up {
+    display: none;
+    width: 90%;
+    max-width: 700px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin: 10rem auto;
+    text-align: center;
+    box-shadow: 20px 40px rgba(198, 2, 2, 0.5);
+    padding: 3rem;
+
+}
+
+#pop_up ul {
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    width: 100%;
+    padding: 1.5rem;
+
+}
+
+#pop_list li {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    padding: 1rem;
+}
